@@ -3,23 +3,23 @@ module github.com/go-composites/range
 go 1.27.1
 
 require (
-	github.com/go-composites/array v0.0.0-20261216094100-7f94feae20e1
-	github.com/go-composites/error v0.0.0-20261214095210-2914cde48bfc
-	github.com/go-composites/number v0.0.0-20261214095304-f10556ec69f7
-	github.com/go-composites/result v0.0.0-20261212114449-994f5bb66531
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.46.0
+	github.com/go-composites/array v0.0.0-20261223015414-c150d3167013
+	github.com/go-composites/error v0.0.0-20261221005537-a63d09d9f61a
+	github.com/go-composites/number v0.0.0-20261218011137-aae8c2ac9acd
+	github.com/go-composites/result v0.0.0-20261223015924-82d5df1de867
+	github.com/onsi/ginkgo/v2 v2.40.3
+	github.com/onsi/gomega v1.47.5
 )
 
 require (
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
-	github.com/go-composites/boolean v0.0.0-20261212114109-d48e4be382dc // indirect
+	github.com/go-composites/boolean v0.0.0-20261214094942-99f49bd84d63 // indirect
 	github.com/go-composites/null v0.0.0-20261129154630-ed7a55b36d76 // indirect
 	github.com/go-composites/string v0.0.0-20261129142241-4eec95fd3ecc // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261211224611-a146631e369a // indirect
+	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
